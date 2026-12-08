@@ -8,6 +8,12 @@ Dataset: [Uliana333/ukrainian-refugees-financial-advisory](https://huggingface.c
 
 ---
 
+## Publication
+
+Zbezhkhovska, U., Polishchuk, Y., & Chumachenko, D. (2026). [A multiagent framework for trustworthy AI financial advisory for displaced Ukrainians in Poland](https://link.springer.com/article/10.1007/s44163-026-02673-3). *Discover Artificial Intelligence*, 6, Article 1730. Published open access on 31 October 2026. DOI: `10.1007/s44163-026-02673-3`.
+
+---
+
 ## Architecture
 
 ```text
